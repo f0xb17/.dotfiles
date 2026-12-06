@@ -37,7 +37,7 @@ rex.action{
     -- Queued last: a font that is not installed fails this step, and the
     -- settings above still apply. Change the family to an installed font.
     rex.client.queue("client.setting.terminal.typography.font", {
-      value = "IoskeleyMono Nerd Font Mono",
+      value = "MonoLisa",
     })
   end,
 }
