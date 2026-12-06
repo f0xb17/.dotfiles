@@ -10,10 +10,8 @@ project-specific documentation or additional agent instruction files.
 Before executing any task in this repository, you must:
 
 1. Read this `AGENTS.md` completely.
-2. Read `docs/GIT_GUIDELINES.md` completely.
-3. Read `docs/DESIGN_GUIDELINES.md` completely.
-4. Inspect the repository structure and files relevant to the assigned task.
-5. Read any applicable project-specific instructions.
+2. Inspect the repository structure and files relevant to the assigned task.
+3. Read any applicable project-specific instructions.
 
 If a required guideline file does not exist or cannot be read, stop and ask the
 user how to proceed.
@@ -63,7 +61,6 @@ user how to proceed.
 
 ## Git Operations
 
-- Follow `docs/GIT_GUIDELINES.md` without exception.
 - Never commit or push unrelated changes.
 - Never discard existing user changes or rewrite shared history.
 
