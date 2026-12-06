@@ -13,9 +13,6 @@ Before executing any task in this repository, you must:
 2. Inspect the repository structure and files relevant to the assigned task.
 3. Read any applicable project-specific instructions.
 
-If a required guideline file does not exist or cannot be read, stop and ask the
-user how to proceed.
-
 ## Decision-Making Policy
 
 - Do not make unauthorized product, architecture, scope, or policy decisions.
