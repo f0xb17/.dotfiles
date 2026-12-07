@@ -1,0 +1,64 @@
+#!/bin/bash
+
+set -euo pipefail
+
+## -- Get the absolute path of the dotfiles location
+DOTFILES="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+
+## -- Create the folders
+mkdir -p "$HOME/.config"
+mkdir -p "$HOME/.config/rex/themes"
+mkdir -p "$HOME/.config/helix"
+
+## -- Link a source file, reporting whether it worked
+link_item() {
+    local label="$1"
+    local source="$2"
+    local destination="$3"
+
+    if ln -sfn "$source" "$destination"; then
+        echo "-- Linked $label."
+    else
+        echo "-- Failed to link $label!"
+    fi
+}
+
+## -- Starship Configuration
+link_item "Starship configuration" \
+    "$DOTFILES/.config/starship.toml" \
+    "$HOME/.config/starship.toml"
+
+## -- Rex Configuration
+REX_THEMES=(
+    tokyo-night
+    tokyo-night-day
+)
+
+for theme in "${REX_THEMES[@]}"; do
+    link_item "Rex theme '$theme'" \
+        "$DOTFILES/.config/rex/themes/$theme" \
+        "$HOME/.config/rex/themes/$theme"
+done
+
+link_item "Rex configuration" \
+    "$DOTFILES/.config/rex/init.lua" \
+    "$HOME/.config/rex/init.lua"
+
+## -- Helix Configuration
+link_item "Helix configuration" \
+    "$DOTFILES/.config/helix/config.toml" \
+    "$HOME/.config/helix/config.toml"
+
+## -- .zshrc file
+link_item ".zshrc" \
+    "$DOTFILES/.zshrc" \
+    "$HOME/.zshrc"
+
+## -- VSCodium Configuration
+if [ -d "$HOME/Library/Application Support/VSCodium" ]; then
+    link_item "VSCodium settings" \
+        "$DOTFILES/VSCodium/User/settings.json" \
+        "$HOME/Library/Application Support/VSCodium/User/settings.json"
+else
+    echo "-- Skipping VSCodium. Not installed!"
+fi
