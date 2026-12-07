@@ -25,6 +25,7 @@ CASKS=(
     helium-browser  # Chromium-based web browser
     openlogi        # local-first alternative to Logitech Options+ for HID++ devices
     rex-app         # terminal multiplexer with persistent sessions
+    rustdesk        # Open-Source Teamviewer Alternative
     spotify         # music streaming service
     vesktop         # custom Discord app
     vscodium        # VS Code without MS branding, telemetry or licensing
