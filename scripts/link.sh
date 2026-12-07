@@ -9,6 +9,7 @@ DOTFILES="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 mkdir -p "$HOME/.config"
 mkdir -p "$HOME/.config/rex/themes"
 mkdir -p "$HOME/.config/helix"
+mkdir -p "$HOME/.config/mole"
 
 ## -- Link a source file, reporting whether it worked
 link_item() {
@@ -48,6 +49,11 @@ link_item "Rex configuration" \
 link_item "Helix configuration" \
     "$DOTFILES/.config/helix/config.toml" \
     "$HOME/.config/helix/config.toml"
+
+## -- mole Configuration
+link_item "Mole whitelist" \
+    "$DOTFILES/.config/mole/whitelist" \
+    "$HOME/.config/mole/whitelist"
 
 ## -- .zshrc file
 link_item ".zshrc" \
