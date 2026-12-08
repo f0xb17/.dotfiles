@@ -31,7 +31,7 @@ zinit snippet OMZP::command-not-found
 setopt extended_glob null_glob
 
 path=(
-  /opt/homebrew/opt/python@3.15/libexec/bin
+  /opt/homebrew/opt/python/libexec/bin
   $path
 )
 
