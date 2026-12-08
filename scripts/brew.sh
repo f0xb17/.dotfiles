@@ -14,6 +14,7 @@ SOFTWARE=(
     zoxide     # shell extension to navigate your filesystem faster
     node       # open-source, cross-platform JavaScript runtime environment
     pnpm       # fast, disk space efficient package manager
+    python     # interpreted, interactive, object-oriented programming language
     rust       # safe, concurrent, practical language
     mole       # deep clean and optimize your Mac
 )
