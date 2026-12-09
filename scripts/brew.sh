@@ -6,6 +6,7 @@ set -euo pipefail
 ## -- prebuilt binary instead of compiling from source.
 SOFTWARE=(
     bat        # cat(1) clone with syntax highlighting and Git integration
+    cmake      # cross-platform build system generator
     eza        # modern, maintained replacement for ls
     fd         # simple, fast and user-friendly alternative to find
     fzf        # command-line fuzzy finder written in Go
@@ -17,6 +18,7 @@ SOFTWARE=(
     python     # interpreted, interactive, object-oriented programming language
     rust       # safe, concurrent, practical language
     mole       # deep clean and optimize your Mac
+    ninja      # small, fast build system
 )
 
 ## -- Casks. Desktop apps arrive as installers rather than bottles, so they
