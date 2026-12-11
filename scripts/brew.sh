@@ -24,6 +24,7 @@ SOFTWARE=(
 ## -- Casks. Desktop apps arrive as installers rather than bottles, so they
 ## -- get a different list, a different check and a different install command.
 CASKS=(
+    android-platform-tools  # adb and fastboot for Android devices
     appcleaner      # application uninstaller
     helium-browser  # Chromium-based web browser
     openlogi        # local-first alternative to Logitech Options+ for HID++ devices
