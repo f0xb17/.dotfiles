@@ -26,12 +26,17 @@ zinit snippet OMZP::git
 zinit snippet OMZP::sudo
 zinit snippet OMZP::command-not-found
 
+# -- Java
+
+export JAVA_HOME="$(brew --prefix graalvm)/libexec/openjdk.jdk/Contents/Home"
+
 # -- Path
 
 setopt extended_glob null_glob
 
 path=(
   /opt/homebrew/opt/python/libexec/bin
+  /opt/homebrew/opt/graalvm/bin
   $path
 )
 
