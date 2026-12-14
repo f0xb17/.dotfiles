@@ -28,7 +28,7 @@ zinit snippet OMZP::command-not-found
 
 # -- Java
 
-export JAVA_HOME="$(brew --prefix graalvm)/libexec/openjdk.jdk/Contents/Home"
+export JAVA_HOME="$(brew --prefix graalvm)/libexec/graalvm.jdk/Contents/Home"
 
 # -- Path
 
