@@ -1,17 +1,21 @@
 # Font
 font-family = MonoLisa
-font-size = 15
+font-size = 16
 
 # Window
 theme = TokyoNight
-maximize = true
+maximize = false
 cursor-style = block
-adjust-cell-height = 5%
+adjust-cell-height = 10%
 title = " "
 window-padding-balance = true
 window-padding-x = 10
 window-padding-y = 0
 window-save-state = always
+background-opacity = 0.8
+background-blur = macos-glass-regular
+
+macos-titlebar-style = tabs
 
 # Keybinds
 keybind = ctrl+s>r=reload_config
