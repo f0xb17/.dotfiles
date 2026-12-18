@@ -23,7 +23,7 @@ SOFTWARE=(
 ## -- get a different list, a different check and a different install command.
 CASKS=(
     appcleaner      # application uninstaller
-    helium-browser  # Chromium-based web browser
+    search-browser  # safari-based web browser
     openlogi        # local-first alternative to Logitech Options+ for HID++ devices
     rex-app         # terminal multiplexer with persistent sessions
     rustdesk        # Open-Source Teamviewer Alternative
