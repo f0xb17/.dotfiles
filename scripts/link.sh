@@ -7,6 +7,7 @@ DOTFILES="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 
 ## -- Create the folders
 mkdir -p "$HOME/.config"
+mkdir -p "$HOME/.config/ghostty"
 mkdir -p "$HOME/.config/rex/themes"
 mkdir -p "$HOME/.config/helix"
 mkdir -p "$HOME/.config/mole"
@@ -29,21 +30,34 @@ link_item "Starship configuration" \
     "$DOTFILES/.config/starship.toml" \
     "$HOME/.config/starship.toml"
 
+## -- Ghostty Configuration
+if [ -d "/Applications/Ghostty.app" ] || [ -d "$HOME/Applications/Ghostty.app" ]; then
+    link_item "Ghostty configuration" \
+        "$DOTFILES/.config/ghostty/config" \
+        "$HOME/.config/ghostty/config"
+else
+    echo "-- Skipping Ghostty. Not installed!"
+fi
+
 ## -- Rex Configuration
-REX_THEMES=(
-    tokyo-night
-    tokyo-night-day
-)
+if [ -d "/Applications/Rex.app" ] || command -v rex >/dev/null 2>&1; then
+    REX_THEMES=(
+        tokyo-night
+        tokyo-night-day
+    )
 
-for theme in "${REX_THEMES[@]}"; do
-    link_item "Rex theme '$theme'" \
-        "$DOTFILES/.config/rex/themes/$theme" \
-        "$HOME/.config/rex/themes/$theme"
-done
+    for theme in "${REX_THEMES[@]}"; do
+        link_item "Rex theme '$theme'" \
+            "$DOTFILES/.config/rex/themes/$theme" \
+            "$HOME/.config/rex/themes/$theme"
+    done
 
-link_item "Rex configuration" \
-    "$DOTFILES/.config/rex/init.lua" \
-    "$HOME/.config/rex/init.lua"
+    link_item "Rex configuration" \
+        "$DOTFILES/.config/rex/init.lua" \
+        "$HOME/.config/rex/init.lua"
+else
+    echo "-- Skipping Rex. Not installed!"
+fi
 
 ## -- Helix Configuration
 link_item "Helix configuration" \
