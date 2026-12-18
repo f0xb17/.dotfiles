@@ -23,7 +23,7 @@
 
   // ### Experimental
   "workbench.experimental.modernUI": true,
-  
+
   // ### Don't restore any windows ###
   "window.restoreWindows": "none",
   "files.hotExit": "off",
@@ -122,4 +122,6 @@
 
   "telemetry.feedback.enabled": false,
   "telemetry.telemetryLevel": "off",
+  "intellij.region": "europe",
+  "intellij.dataSharing": "none",
 }
