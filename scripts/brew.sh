@@ -28,7 +28,6 @@ CASKS=(
     rex-app         # terminal multiplexer with persistent sessions
     rustdesk        # Open-Source Teamviewer Alternative
     spotify         # music streaming service
-    vesktop         # custom Discord app
     vscodium        # VS Code without MS branding, telemetry or licensing
 )
 
