@@ -55,7 +55,7 @@
   "editor.hover.sticky": true,
   "editor.codeActionsOnSave": {
     "source.fixAll.stylelint": "explicit",
-    "source.organizeImports": "never",
+    "source.organizeImports": "never"
   },
   "editor.inlineSuggest.enabled": true,
   "editor.find.addExtraSpaceOnTop": false,
@@ -109,7 +109,7 @@
     "**/temp": true,
     "**/yarn.lock": true,
     "**/CHANGELOG*": true,
-    "**/LICENSE*": true,
+    "**/LICENSE*": true
   },
 
   "css.lint.hexColorLength": "ignore",
@@ -121,7 +121,5 @@
   "git.openRepositoryInParentFolders": "never",
 
   "telemetry.feedback.enabled": false,
-  "telemetry.telemetryLevel": "off",
-  "intellij.region": "europe",
-  "intellij.dataSharing": "none",
+  "telemetry.telemetryLevel": "off"
 }
