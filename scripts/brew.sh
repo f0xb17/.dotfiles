@@ -12,7 +12,7 @@ SOFTWARE=(
     gh         # GitHub command-line tool
     starship   # cross-shell prompt for astronauts
     zoxide     # shell extension to navigate your filesystem faster
-    node       # open-source, cross-platform JavaScript runtime environment
+    bun        # open-source, cross-platform JavaScript runtime environment
     pnpm       # fast, disk space efficient package manager
     python     # interpreted, interactive, object-oriented programming language
     rust       # safe, concurrent, practical language
@@ -22,7 +22,6 @@ SOFTWARE=(
 ## -- Casks. Desktop apps arrive as installers rather than bottles, so they
 ## -- get a different list, a different check and a different install command.
 CASKS=(
-    android-platform-tools  # adb and fastboot for Android devices
     appcleaner      # application uninstaller
     helium-browser  # Chromium-based web browser
     openlogi        # local-first alternative to Logitech Options+ for HID++ devices
