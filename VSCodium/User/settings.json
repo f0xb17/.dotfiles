@@ -122,4 +122,5 @@
 
   "telemetry.feedback.enabled": false,
   "telemetry.telemetryLevel": "off",
+  "redhat.telemetry.enabled": false,
 }
