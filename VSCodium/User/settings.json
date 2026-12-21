@@ -55,7 +55,7 @@
   "editor.hover.sticky": true,
   "editor.codeActionsOnSave": {
     "source.fixAll.stylelint": "explicit",
-    "source.organizeImports": "never",
+    "source.organizeImports": "never"
   },
   "editor.inlineSuggest.enabled": true,
   "editor.find.addExtraSpaceOnTop": false,
@@ -109,7 +109,7 @@
     "**/temp": true,
     "**/yarn.lock": true,
     "**/CHANGELOG*": true,
-    "**/LICENSE*": true,
+    "**/LICENSE*": true
   },
 
   "css.lint.hexColorLength": "ignore",
@@ -122,5 +122,5 @@
 
   "telemetry.feedback.enabled": false,
   "telemetry.telemetryLevel": "off",
-  "redhat.telemetry.enabled": false,
+  "redhat.telemetry.enabled": false
 }
