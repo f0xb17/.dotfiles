@@ -74,11 +74,11 @@ link_item ".zshrc" \
     "$DOTFILES/.zshrc" \
     "$HOME/.zshrc"
 
-## -- VSCodium Configuration
-if [ -d "$HOME/Library/Application Support/VSCodium" ]; then
-    link_item "VSCodium settings" \
-        "$DOTFILES/VSCodium/User/settings.json" \
-        "$HOME/Library/Application Support/VSCodium/User/settings.json"
+## -- Visual Studio Code Insiders Configuration
+if [ -d "$HOME/Library/Application Support/Code - Insiders" ]; then
+    link_item "Visual Studio Code Insiders settings" \
+        "$DOTFILES/Code - Insiders/User/settings.json" \
+        "$HOME/Library/Application Support/Code - Insiders/User/settings.json"
 else
-    echo "-- Skipping VSCodium. Not installed!"
+    echo "-- Skipping Visual Studio Code Insiders. Not installed!"
 fi
