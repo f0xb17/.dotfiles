@@ -1,0 +1,148 @@
+// Zed settings
+//
+// Based on the Visual Studio Code Insiders configuration in
+// Code - Insiders/User/settings.json.
+//
+// For information about Zed settings, see:
+// https://zed.dev/docs/configuring-zed
+
+{
+  // ### General ###
+  "cli_default_open_behavior": "existing_window",
+  "vim_mode": true,
+  "base_keymap": "VSCode",
+  "disable_ai": true,
+  "show_edit_predictions": false,
+  "restore_on_startup": "empty_tab",
+  "session": {
+    "restore_unsaved_buffers": false,
+    "trust_all_worktrees": true,
+  },
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+    "anthropic_retention": false,
+  },
+
+  // ### Visuals ###
+  "theme": {
+    "mode": "system",
+    "light": "Tokyo Night Light",
+    "dark": "Tokyo Night",
+  },
+  "icon_theme": "JetBrains New UI Icons (Dark)",
+  "ui_font_size": 16,
+  "ui_font_family": "MonoLisa",
+  "buffer_font_family": "MonoLisa",
+  "buffer_font_size": 16,
+  "buffer_line_height": {
+    "custom": 1.7,
+  },
+  "cursor_blink": true,
+  "cursor_shape": "bar",
+  "cursor_animation": {
+    "enabled": true,
+  },
+  "show_whitespaces": "boundary",
+  "current_line_highlight": "all",
+  "minimap": {
+    "show": "never",
+  },
+  "sticky_scroll": {
+    "enabled": true,
+  },
+  "window_title_format": "${projectName}",
+  "status_bar": {
+    "experimental.show": false,
+  },
+  "toolbar": {
+    "breadcrumbs": true,
+  },
+
+  // ### Project panel ###
+  "project_panel": {
+    "dock": "left",
+    "indent_size": 12,
+    "indent_guides": {
+      "show": "never",
+    },
+    "file_icons": true,
+    "git_status": true,
+    "auto_fold_dirs": false,
+  },
+
+  // ### Editor ###
+  "tab_size": 2,
+  "hard_tabs": false,
+  "soft_wrap": "bounded",
+  "preferred_line_length": 150,
+  "code_lens": "off",
+  "format_on_save": "on",
+  "autosave": "off",
+  "remove_trailing_whitespace_on_save": false,
+  "ensure_final_newline_on_save": true,
+  "line_ending": "prefer_lf",
+  "max_tabs": 5,
+  "tabs": {
+    "git_status": true,
+  },
+  "gutter": {
+    "line_numbers": true,
+    "folds": false,
+  },
+
+  // ### Terminal ###
+  "terminal": {
+    "font_family": "MonoLisa",
+    "font_size": 15,
+    "blinking": "on",
+    "cursor_shape": "bar",
+    "dock": "bottom",
+    "starts_open": false,
+  },
+
+  // ### Search exclusions ###
+  "file_scan_exclusions": [
+    // Zed defaults
+    "**/.git",
+    "**/.svn",
+    "**/.hg",
+    "**/.jj",
+    "**/.sl",
+    "**/.repo",
+    "**/CVS",
+    "**/.DS_Store",
+    "**/Thumbs.db",
+    "**/.classpath",
+    "**/.settings",
+    // Visual Studio Code search.exclude
+    "**/*.snap",
+    "**/*.svg",
+    "**/.nuxt",
+    "**/.output",
+    "**/.pnpm",
+    "**/.vscode",
+    "**/.yarn",
+    "**/assets",
+    "**/bower_components",
+    "**/dist/**",
+    "**/logs",
+    "**/node_modules",
+    "**/out/**",
+    "**/package-lock.json",
+    "**/pnpm-lock.yaml",
+    "**/public",
+    "**/temp",
+    "**/yarn.lock",
+    "**/CHANGELOG*",
+    "**/LICENSE*",
+  ],
+
+  // ### Prettier ###
+  "prettier": {
+    "allowed": true,
+    "printWidth": 200,
+    "semi": false,
+    "singleQuote": true,
+  },
+}

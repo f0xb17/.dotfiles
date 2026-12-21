@@ -122,7 +122,5 @@
 
   "telemetry.feedback.enabled": false,
   "telemetry.telemetryLevel": "off",
-  "workbench.enableExperiments": false,
-  "chat.disableAIFeatures": true,
   "redhat.telemetry.enabled": false,
 }

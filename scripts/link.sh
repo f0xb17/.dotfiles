@@ -11,6 +11,7 @@ mkdir -p "$HOME/.config/ghostty"
 mkdir -p "$HOME/.config/rex/themes"
 mkdir -p "$HOME/.config/helix"
 mkdir -p "$HOME/.config/mole"
+mkdir -p "$HOME/.config/zed"
 
 ## -- Link a source file, reporting whether it worked
 link_item() {
@@ -74,11 +75,20 @@ link_item ".zshrc" \
     "$DOTFILES/.zshrc" \
     "$HOME/.zshrc"
 
-## -- Visual Studio Code Insiders Configuration
-if [ -d "$HOME/Library/Application Support/Code - Insiders" ]; then
-    link_item "Visual Studio Code Insiders settings" \
-        "$DOTFILES/Code - Insiders/User/settings.json" \
-        "$HOME/Library/Application Support/Code - Insiders/User/settings.json"
+## -- Zed Configuration
+if [ -d "/Applications/Zed.app" ] || [ -d "$HOME/Applications/Zed.app" ]; then
+    link_item "Zed settings" \
+        "$DOTFILES/.config/zed/settings.json" \
+        "$HOME/.config/zed/settings.json"
 else
-    echo "-- Skipping Visual Studio Code Insiders. Not installed!"
+    echo "-- Skipping Zed. Not installed!"
+fi
+
+## -- VSCodium Configuration
+if [ -d "$HOME/Library/Application Support/VSCodium" ]; then
+    link_item "VSCodium settings" \
+        "$DOTFILES/VSCodium/User/settings.json" \
+        "$HOME/Library/Application Support/VSCodium/User/settings.json"
+else
+    echo "-- Skipping VSCodium. Not installed!"
 fi

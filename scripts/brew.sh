@@ -22,13 +22,13 @@ SOFTWARE=(
 ## -- Casks. Desktop apps arrive as installers rather than bottles, so they
 ## -- get a different list, a different check and a different install command.
 CASKS=(
-    appcleaner                  # application uninstaller
-    search-browser              # safari-based web browser
-    openlogi                    # local-first alternative to Logitech Options+ for HID++ devices
-    rex-app                     # terminal multiplexer with persistent sessions
-    rustdesk                    # Open-Source Teamviewer Alternative
-    spotify                     # music streaming service
-    visual-studio-code@insiders # VS Code Insiders
+    appcleaner      # application uninstaller
+    search-browser  # safari-based web browser
+    openlogi        # local-first alternative to Logitech Options+ for HID++ devices
+    rex-app         # terminal multiplexer with persistent sessions
+    rustdesk        # Open-Source Teamviewer Alternative
+    spotify         # music streaming service
+    vscodium        # VS Code without MS branding, telemetry or licensing
 )
 
 ## -- Print a line, whatever it contains

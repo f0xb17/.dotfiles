@@ -65,7 +65,7 @@ setopt hist_save_no_dups
 
 # -- Aliases
 
-alias code='"/Applications/Visual Studio Code - Insiders.app/Contents/Resources/app/bin/code"'
+alias code='/Applications/VSCodium.app/Contents/Resources/app/bin/codium'
 alias rr='rex config reload && rex do apply_config'
 
 alias ls="eza -al --color=always --group-directories-first --icons --git"
