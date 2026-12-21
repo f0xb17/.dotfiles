@@ -26,6 +26,14 @@ zinit snippet OMZP::git
 zinit snippet OMZP::sudo
 zinit snippet OMZP::command-not-found
 
+# -- JAVA
+
+export JAVA_HOME='/Volumes/Nostromo/.local/java/graalvm-jdk/Contents/Home'
+
+# -- GRADLE
+
+export GRADLE_HOME='/Volumes/Nostromo/.local/java/gradle'
+
 # -- Path
 
 setopt extended_glob null_glob
@@ -34,6 +42,8 @@ path=(
   /opt/homebrew/bin
   /opt/homebrew/sbin
   /opt/homebrew/opt/python/libexec/bin
+  "${JAVA_HOME}/bin"
+  "${GRADLE_HOME}/bin"
   $path
 )
 
