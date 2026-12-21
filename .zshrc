@@ -75,13 +75,14 @@ alias install="brew install"
 alias update="brew update && brew upgrade && brew cleanup"
 alias remove="brew uninstall"
 
+alias dot="cd ~/.dotfiles/"
+
 # -- Functions
 
 brew-purge() {
   brew uninstall "$@" && brew autoremove
 }
 
-alias dot="cd ~/.dotfiles/"
 # -- Sourcing
 
 eval "$(fzf --zsh)"
