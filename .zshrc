@@ -30,6 +30,10 @@ zinit snippet OMZP::command-not-found
 
 export JAVA_HOME='/Volumes/Nostromo/.local/java/graalvm-jdk/Contents/Home'
 
+# -- Kotlin
+
+export KOTLIN_HOME='/Volumes/Nostromo/.local/java/kotlinc'
+
 # -- GRADLE
 
 export GRADLE_HOME='/Volumes/Nostromo/.local/java/gradle'
@@ -43,6 +47,7 @@ path=(
   /opt/homebrew/sbin
   /opt/homebrew/opt/python/libexec/bin
   "${JAVA_HOME}/bin"
+  "${KOTLIN_HOME}/bin"
   "${GRADLE_HOME}/bin"
   $path
 )
