@@ -1,4 +1,4 @@
-theme = "tokyonight-transparent"
+theme = "tokyonight"
 
 [editor]
 auto-save = true

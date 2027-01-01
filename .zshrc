@@ -26,11 +26,23 @@ zinit snippet OMZP::git
 zinit snippet OMZP::sudo
 zinit snippet OMZP::command-not-found
 
+# -- JAVA
+
+export JAVA_HOME="$(brew --prefix graalvm)"
+
+# -- Gradle
+
+export GRADLE_HOME="$(brew --prefix gradle)/libexec"
+
 # -- Path
 
 setopt extended_glob null_glob
 
 path=(
+  /opt/homebrew/bin
+  /opt/homebrew/sbin
+  /opt/homebrew/opt/python/libexec/bin
+  "${JAVA_HOME}/bin"
   $path
 )
 
@@ -51,25 +63,24 @@ setopt share_history
 setopt hist_save_no_dups
 
 # -- Aliases
-alias code='/Applications/VSCodium.app/Contents/Resources/app/bin/codium'
+
+alias code='"/Applications/Visual Studio Code - Insiders.app/Contents/Resources/app/bin/code"'
+alias rr='rex config reload && rex do apply_config'
 
 alias ls="eza -al --color=always --group-directories-first --icons --git"
-alias c="clear"
-alias ff="fastfetch"
-
 alias cat="bat"
-alias catnn="bat --style=numbers"
-alias catn="bat --style=numbers,changes"
 
 alias install="brew install"
 alias update="brew update && brew upgrade && brew cleanup"
 alias remove="brew uninstall"
 
-alias gp="git pull"
-alias gs="git status"
-alias gc="gh repo clone"
-alias builds="cd ~/builds/"
-alias dot="cd ~/.config/dotfiles/"
+alias dot="cd ~/.dotfiles/"
+
+# -- Functions
+
+brew-purge() {
+  brew uninstall "$@" && brew autoremove
+}
 
 # -- Sourcing
 
@@ -93,3 +104,4 @@ eval "$(starship init zsh)"
 
 # To hide the Homebrew environment hints
 export HOMEBREW_NO_ENV_HINTS=1
+export PATH="$HOME/.local/bin:$PATH"

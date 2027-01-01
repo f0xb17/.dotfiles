@@ -1,25 +1,28 @@
 {
   // ### Visuals ###
-  "editor.fontFamily": "IoskeleyMono Nerd Font Mono",
-  "editor.fontSize": 15,
-  "editor.lineHeight": 1.6,
-  "editor.fontLigatures": "'feat','ures'",
+  "editor.fontFamily": "'IoskeleyMonoTerm Nerd Font', monospace",
+  "editor.fontSize": 17,
+  "editor.lineHeight": 1.5,
+  "editor.fontLigatures": false,
   "window.title": "${rootName}",
   "window.titleBarStyle": "custom",
   "files.simpleDialog.enable": false,
-  "workbench.sideBar.location": "right",
+  "workbench.sideBar.location": "left",
   "editor.renderWhitespace": "boundary",
-  "workbench.activityBar.location": "bottom",
+  "workbench.activityBar.location": "default",
   "workbench.tree.indent": 12,
   "workbench.tree.renderIndentGuides": "none",
   "workbench.statusBar.visible": false,
   "workbench.secondarySideBar.defaultVisibility": "hidden",
   "workbench.secondarySideBar.showLabels": false,
-  "workbench.preferredDarkColorTheme": "Claude Dark",
-  "workbench.preferredLightColorTheme": "Claude Light",
+  "workbench.preferredLightColorTheme": "Tokyo Night Light",
+  "workbench.preferredDarkColorTheme": "Tokyo Night",
   "workbench.preferredHighContrastLightColorTheme": "Default High Contrast Light",
   "workbench.iconTheme": "jetbrains-file-icon-theme-auto",
   "window.autoDetectColorScheme": true,
+
+  // ### Experimental
+  "workbench.experimental.modernUI": true,
 
   // ### Don't restore any windows ###
   "window.restoreWindows": "none",
@@ -32,7 +35,6 @@
   "explorer.fileNesting.expand": false,
 
   // ### Editor ###
-  "editor.cursorSmoothCaretAnimation": "on",
   "editor.tabSize": 2,
   "editor.wordWrap": "on",
   "editor.wordWrapColumn": 40,
@@ -42,7 +44,9 @@
   "editor.glyphMargin": false,
   "editor.formatOnSave": true,
   "editor.minimap.enabled": false,
-  "editor.cursorBlinking": "blink",
+  "editor.cursorSmoothCaretAnimation": "explicit",
+  "editor.cursorBlinking": "smooth",
+  "editor.cursorStyle": "block",
   "editor.suggestSelection": "first",
   "editor.guides.bracketPairs": "active",
   "editor.wordSeparators": "/\\()\"':,.;<>~!@#$%^&*|+=[]{}`?-",
@@ -54,8 +58,9 @@
     "source.fixAll.stylelint": "explicit",
     "source.organizeImports": "never",
   },
-  "editor.inlineSuggest.enabled": true,
+  "editor.inlineSuggest.enabled": false,
   "editor.find.addExtraSpaceOnTop": false,
+  "editor.smoothScrolling": true,
   "breadcrumbs.enabled": true,
   "files.eol": "\n",
   "files.insertFinalNewline": true,
@@ -67,11 +72,12 @@
   "workbench.editor.limit.perEditorGroup": true,
   "workbench.editor.limit.value": 5,
   "workbench.startupEditor": "none",
+  "workbench.tips.enabled": false,
   "workbench.list.smoothScrolling": true,
   "workbench.tree.expandMode": "singleClick",
 
   // ### Terminal ###
-  "terminal.integrated.fontFamily": "IoskeleyMono Nerd Font Mono",
+  "terminal.integrated.fontFamily": "IoskeleyMonoTerm Nerd Font",
   "terminal.integrated.fontSize": 15,
   "terminal.integrated.cursorBlinking": true,
   "terminal.integrated.cursorStyle": "line",
@@ -117,6 +123,17 @@
 
   "git.openRepositoryInParentFolders": "never",
 
+  // ### Telemetry ###
   "telemetry.feedback.enabled": false,
   "telemetry.telemetryLevel": "off",
+  "redhat.telemetry.enabled": false,
+  "workbench.enableExperiments": false,
+  "workbench.settings.enableNaturalLanguageSearch": false,
+  "workbench.settings.showAISearchToggle": false,
+
+  // ### AI and Copilot ###
+  "chat.disableAIFeatures": true,
+  "chat.agent.enabled": false,
+  "extensions.ignoreRecommendations": true,
+  "update.showReleaseNotes": true,
 }

@@ -1,6 +1,9 @@
 # https://github.com/dmmulroy/dotfiles/blob/main/.config/starship/config.toml
 # Taken from dmmulroy. Just changed a bit. Thanks for sharing!
 
+# Give external-volume commands (e.g. JDK on /Volumes/Nostromo) more time.
+command_timeout = 2000
+
 [character]
 success_symbol = '[](bold green)'
 error_symbol = '[](bold red)'
